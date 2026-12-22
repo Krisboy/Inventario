@@ -22,7 +22,6 @@ header a {
 }
 
 main {
-    max-width: 1000px;
     margin: 24px auto;
     padding: 24px;
     background: #fff;
@@ -34,8 +33,14 @@ h1 {
     font-size: 24px;
 }
 
+h2 {
+    margin-top: 0;
+}
+
+
 a {
     color: #24608f;
+    text-decoration: none;
 }
 
 .encabezado {
@@ -50,6 +55,7 @@ a {
 }
 
 .tabla {
+    background-color: #d6d6d6;
     overflow-x: auto;
 }
 
@@ -66,7 +72,8 @@ td {
 }
 
 th {
-    background: #eee;
+    background: #24608f;
+    color: white;
 }
 
 .numero {
@@ -99,7 +106,8 @@ th {
 }
 
 form {
-    max-width: 480px;
+    padding-left: 20%;
+    padding-right: 20%;
 }
 
 label {
@@ -135,4 +143,8 @@ textarea {
 
 .boton-peligro {
     background: #b02a2a;
+}
+
+.titulo {
+    text-align: center;
 }
